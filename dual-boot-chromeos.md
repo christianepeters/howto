@@ -13,6 +13,8 @@ I followed these guides:
 - https://docs.chrultrabook.com/docs/installing/dualboot.html
 - https://github.com/chrultrabook/crap
 
+I leaned heavily on [claude.ai](https://claude.ai/) to make things work and write up the guide in the end.
+
 ## Preparation
 
 Backup all local data — enabling Developer Mode wipes the device.
@@ -46,7 +48,7 @@ Then press `Ctrl+Alt+Refresh(F2)` to switch to VT2.
 
 Log in as `chronos` with no password.
 
-```
+```bash
 curl -L https://tinyurl.com/crap-cb-01 -o /tmp/crap.sh
 cp /tmp/crap.sh /run/crap.sh
 sudo -i
@@ -71,7 +73,7 @@ Then press `Ctrl+Alt+Refresh(F2)` to switch to VT2.
 
 Log in as `chronos` with no password.
 
-```
+```bash
 curl -L https://github.com/MrChromebox/scripts/raw/main/firmware-util.sh \
   -o /tmp/firmware-util.sh && sudo bash /tmp/firmware-util.sh
 ```
@@ -113,3 +115,5 @@ At the developer mode screen on every boot:
 ## See also
 
 - Post-install checklist: https://github.com/christianepeters/howto/blob/master/ubuntu-config.md
+
+
