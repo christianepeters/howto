@@ -1,10 +1,12 @@
 # Installing OpenSSL 3.4+
 
-Many Operating systems still come with older openssl versions that have no PQC algorithm support.
+Many operating systems still come with older openssl versions that have no PQC algorithm support.
 ```text
 $ openssl version
 OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
 ```
+
+Update: Ubuntu 26.04 LTS (and 25.10) ships `OpenSSL 3.5+` natively with built-in ML-KEM and ML-DSA support. Check `openssl version` first. The options below are only needed on older environments such as Ubuntu 24.04 LTS. Option A wraps the `openssl` CLI only; use Option B if language runtimes such as Python also need the upgraded `libssl` shared library.
 
 
 ## Option A: Instant via Docker
